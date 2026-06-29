@@ -1,0 +1,8 @@
+services:
+  shop-bot:
+    build: .
+    env_file:
+      - .env
+    volumes:
+      - ./shop.db:/app/shop.db
+    restart: unless-stopped
